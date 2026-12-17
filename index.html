@@ -143,10 +143,10 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px}
           <h3>Student Software Engineer</h3>
           <p class="org">WPI Academic and Research Computing, Worcester, MA</p>
           <ul>
-            <li>Connected Claude Code to WPI's self-hosted LLMs (Qwen3, Muse) and benchmarked them against Claude Sonnet 5.5 on identical tasks; a 7-hour Qwen3 run I flagged led ARC to scale it to 2 GPUs.</li>
-            <li>Cut scan time about 15× across 1,000+ VM endpoints by building two concurrent Python auditors (bounded thread pools) that check each VM's liveness, web interface, TLS certificate and DNS CNAME records.</li>
-            <li>Built an OpenAI API pipeline that generated alt text for 3,500+ images and stored the results in PostgreSQL, making them screen-reader accessible and saving 50+ hours of manual work.</li>
-            <li>Migrated 110+ GitLab projects (100+ GB of academic research data) across institutional servers with zero data loss.</li>
+            <li>Tested the AI models WPI runs on its own servers against Claude on the same tasks, and my findings led the team to give them more computing power.</li>
+            <li>Built two Python tools that check 1,000+ of the university's virtual servers about 15× faster by running checks in parallel (multithreading), flagging 650+ inactive systems and invalid security certificates. Each scan covers whether the server is up, its web interface, its TLS certificate and its DNS records.</li>
+            <li>Built an AI pipeline with the OpenAI API that wrote descriptions for 3,500+ images, so visually impaired users with screen readers can understand them. It stores the results in PostgreSQL and saved 50+ hours of manual work.</li>
+            <li>Moved 110+ GitLab projects (100+ GB of research data) between university servers with zero data loss.</li>
           </ul>
         </div>
       </article>
